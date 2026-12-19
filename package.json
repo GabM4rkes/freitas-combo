@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "description": "Site + sistema de agendamento da Freitas Barber Shop",
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "server.js",
+  "name": "freitas-combo",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "version": "1.0.0"
+}
