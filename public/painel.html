@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel — Freitas Barber Shop</title>
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="logo">Painel do dono</div>
+    <h1>FREITAS <span>BARBER SHOP</span></h1>
+  </header>
+
+  <div class="card" id="loginCard">
+    <input id="pin" type="password" inputmode="numeric" placeholder="PIN de acesso">
+    <button class="btn" id="loginBtn">Entrar</button>
+    <div class="msg" id="loginMsg"></div>
+  </div>
+
+  <div id="panel" style="display:none">
+    <h2>⏳ Pedidos aguardando confirmação</h2>
+    <div class="card" id="pending"></div>
+    <h2>✅ Agenda — confirmados</h2>
+    <div class="card" id="confirmed"></div>
+    <h2>Histórico</h2>
+    <div class="card" id="history"></div>
+    <p class="note" style="margin-top:16px">Pedido pendente reserva o horário por 2h. Confirmar bloqueia o horário pra todo mundo; recusar libera na hora.</p>
+  </div>
+</div>
+<script src="/painel.js"></script>
+</body>
+</html>

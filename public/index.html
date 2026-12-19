@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Freitas Barber Shop — Barbearia e agendamento online em São Sebastião do Paraíso/MG</title>
+<meta name="description" content="Freitas Barber Shop, Av. Brasil 275, Vila Helena, São Sebastião do Paraíso/MG. Corte, barba e pigmentação com agendamento online. WhatsApp (35) 99893-2223.">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="eyebrow">Barbearia · São Sebastião do Paraíso/MG</div>
+  <div class="scissors" aria-hidden="true">✂</div>
+  <h1>FREITAS<span>BARBER SHOP</span></h1>
+  <p class="tagline">Corte na régua, barba no capricho.<br>Escolha o serviço, o dia e o horário — a gente confirma.</p>
+  <p class="since">Desde 2017</p>
+  <div class="status"><span class="dot" id="dot"></span><span id="statusLabel">Carregando…</span></div>
+  <div class="ctas">
+    <a class="btn gold" href="#agendar">Agendar horário</a>
+    <a class="btn ghost" href="https://instagram.com/freitasbarbers" target="_blank" rel="noopener">@freitasbarbers</a>
+  </div>
+</header>
+
+<div class="wrap" id="agendar">
+  <h2>1 · Escolha o serviço</h2>
+  <div class="card" id="services"></div>
+  <p class="note">Preços de exemplo — valores finais confirmados pela barbearia.</p>
+
+  <h2>2 · Escolha o dia</h2>
+  <div class="days" id="days"></div>
+
+  <h2>3 · Escolha o horário</h2>
+  <div class="slots" id="slots"></div>
+  <p class="note" id="slotsNote"></p>
+
+  <h2>4 · Seus dados</h2>
+  <div class="card">
+    <input id="name" placeholder="Seu nome" autocomplete="name">
+    <input id="phone" placeholder="Seu WhatsApp com DDD (ex.: 35 99999-9999)" inputmode="tel" autocomplete="tel">
+    <button class="btn" id="submit" disabled>Pedir agendamento</button>
+    <div class="msg" id="msg"></div>
+  </div>
+
+  <h2>Já pediu um horário?</h2>
+  <div class="card">
+    <input id="codeInput" placeholder="Código do pedido (ex.: A1B2C3)" style="text-transform:uppercase">
+    <button class="btn ghost" id="checkCode">Consultar status</button>
+    <div class="msg" id="codeMsg"></div>
+  </div>
+
+  <h2>Horários de funcionamento</h2>
+  <div class="card small">
+    Segunda: 14h30 às 20h<br>
+    Terça a sexta: 9h às 20h<br>
+    Sábado: 9h às 19h<br>
+    Domingo: fechado
+  </div>
+
+  <h2>Onde fica</h2>
+  <div class="card small">
+    Av. Brasil, 275 — Vila Helena, São Sebastião do Paraíso/MG<br><br>
+    <a class="btn ghost" href="https://www.google.com/maps/search/?api=1&amp;query=Freitas+Barber+Shop+Av.+Brasil+275+Vila+Helena+S%C3%A3o+Sebasti%C3%A3o+do+Para%C3%ADso+MG" target="_blank" rel="noopener">Ver no mapa</a>
+  </div>
+
+  <footer>
+    Av. Brasil, 275 — Vila Helena, São Sebastião do Paraíso/MG<br>
+    Instagram: <a href="https://instagram.com/freitasbarbers" target="_blank" rel="noopener">@freitasbarbers</a><br>
+    WhatsApp: <a href="https://wa.me/5535998932223" target="_blank" rel="noopener">(35) 99893-2223</a>
+  </footer>
+</div>
+<a class="fab" href="https://wa.me/5535998932223?text=Oi!%20Quero%20agendar%20um%20hor%C3%A1rio%20na%20Freitas%20Barber%20Shop." target="_blank" rel="noopener">💬 WhatsApp</a>
+<script src="/app.js"></script>
+</body>
+</html>
